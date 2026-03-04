@@ -1,0 +1,16 @@
+
+
+.stats {
+  display: inline-flex;
+  border-radius: var(--rounded-box);
+  overflow: hidden;
+}
+.stat {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem;
+  border-color: rgba(0,0,0,0.1);
+}
+.stat-title {
+  opacity: 0.6;
+}
